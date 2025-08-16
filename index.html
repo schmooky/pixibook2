@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Host App</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    .wrap { display: grid; place-items: center; height: 100%; gap: 16px; }
+    a.button { padding: 10px 14px; border-radius: 8px; background:#111; color:#fff; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Host App</h1>
+    <p>This is your application. PixiBook lives alongside it.</p>
+    <a class="button" href="/pixibook.html">Open PixiBook</a>
+    <div id="host"></div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </div>
+</body>
+</html>
